@@ -155,8 +155,8 @@ if st.button("Predict DCR"):
     frp_features = np.hstack([
 
         frp_num,
-        direction_encoded,
-        orientation_encoded
+        np.array([direction_encoded]),
+        np.array([orientation_encoded])
     ])
 
     # ----------------------------------------------
