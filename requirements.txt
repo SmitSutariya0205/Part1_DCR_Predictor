@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+scikit-learn
+joblib
+torch==2.8.0+cpu
+torch-geometric
+--extra-index-url https://download.pytorch.org/whl/cpu
